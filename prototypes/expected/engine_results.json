@@ -1,0 +1,235 @@
+{
+  "base_plan": {
+    "status": "Optimal",
+    "solve_seconds": 0.26,
+    "n_vars": 1072,
+    "n_cons": 491,
+    "contribution_qar": 19169212,
+    "fill_rate_pct": 97.9,
+    "essential_fill_pct": 97.9,
+    "essential_fill_by_channel_pct": {
+      "HYP": 100.0,
+      "SUP": 100.0,
+      "GRO": 92.6,
+      "WHS": 100.0,
+      "PHA": 100.0
+    },
+    "imported_essentials_fill_by_channel_pct": {
+      "HYP": 100.0,
+      "SUP": 100.0,
+      "GRO": 100.0,
+      "WHS": 100.0,
+      "PHA": 100.0
+    },
+    "essential_cases_at_plus8_price": 0,
+    "essentials_at_normal_price_fill_pct": 97.9,
+    "groceries_essentials_at_normal_price_fill_pct": 92.6,
+    "air_freight_cases": 0,
+    "packaging_overland_or_air": 0,
+    "overland_cases": 0,
+    "line_setups": 20,
+    "overtime_hours": 154,
+    "written_off_cases": 0,
+    "promo_spend_qar": 0
+  },
+  "weak_point_scan": {
+    "bottlenecks": [
+      {
+        "resource": "Delivery fleet",
+        "department": "Sales / Supply Chain",
+        "gain_from_plus10pct_qar": 327934,
+        "fill_change_pts": 2.0
+      },
+      {
+        "resource": "Packaging stock (preforms, caps)",
+        "department": "Supply Chain / Bottling",
+        "gain_from_plus10pct_qar": 15300,
+        "fill_change_pts": 0.0
+      },
+      {
+        "resource": "Warehouse labour hours",
+        "department": "HR",
+        "gain_from_plus10pct_qar": 9231,
+        "fill_change_pts": 0.0
+      },
+      {
+        "resource": "Bottling line hours",
+        "department": "Water Treatment & Bottling",
+        "gain_from_plus10pct_qar": 2204,
+        "fill_change_pts": 0.0
+      },
+      {
+        "resource": "Working-capital ceiling",
+        "department": "Finance",
+        "gain_from_plus10pct_qar": 0,
+        "fill_change_pts": 0.0
+      },
+      {
+        "resource": "Promo budget",
+        "department": "A&P",
+        "gain_from_plus10pct_qar": 0,
+        "fill_change_pts": 0.0
+      },
+      {
+        "resource": "Overland import capacity",
+        "department": "Supply Chain",
+        "gain_from_plus10pct_qar": 0,
+        "fill_change_pts": 0.0
+      },
+      {
+        "resource": "Cool storage space",
+        "department": "Supply Chain",
+        "gain_from_plus10pct_qar": -7,
+        "fill_change_pts": -0.1
+      }
+    ],
+    "stress_tests": [
+      {
+        "shock": "Bottling line 1 down",
+        "contribution_loss_qar": 5543299,
+        "fill_pct": 67.7,
+        "essential_fill_pct": 67.5,
+        "groceries_essential_fill_pct": 60.9,
+        "essentials_at_normal_price_fill_pct": 67.5,
+        "groceries_essentials_at_normal_price_fill_pct": 60.9
+      },
+      {
+        "shock": "Fleet -30%",
+        "contribution_loss_qar": 4057678,
+        "fill_pct": 75.2,
+        "essential_fill_pct": 75.2,
+        "groceries_essential_fill_pct": 63.5,
+        "essentials_at_normal_price_fill_pct": 75.2,
+        "groceries_essentials_at_normal_price_fill_pct": 63.5
+      },
+      {
+        "shock": "Hormuz closed 4 weeks",
+        "contribution_loss_qar": 3656720,
+        "fill_pct": 84.0,
+        "essential_fill_pct": 84.1,
+        "groceries_essential_fill_pct": 53.8,
+        "essentials_at_normal_price_fill_pct": 84.1,
+        "groceries_essentials_at_normal_price_fill_pct": 53.8
+      },
+      {
+        "shock": "Ramadan demand +30% on essentials",
+        "contribution_loss_qar": 159625,
+        "fill_pct": 90.1,
+        "essential_fill_pct": 90.1,
+        "groceries_essential_fill_pct": 87.6,
+        "essentials_at_normal_price_fill_pct": 90.1,
+        "groceries_essentials_at_normal_price_fill_pct": 87.6
+      },
+      {
+        "shock": "Heatwave: cool space -30%",
+        "contribution_loss_qar": 21111,
+        "fill_pct": 97.9,
+        "essential_fill_pct": 97.9,
+        "groceries_essential_fill_pct": 92.6,
+        "essentials_at_normal_price_fill_pct": 97.9,
+        "groceries_essentials_at_normal_price_fill_pct": 92.6
+      }
+    ]
+  },
+  "supply_shock": {
+    "no_rerouting": {
+      "status": "Optimal",
+      "solve_seconds": 0.12,
+      "n_vars": 1112,
+      "n_cons": 707,
+      "contribution_qar": 11478028,
+      "fill_rate_pct": 65.9,
+      "essential_fill_pct": 66.0,
+      "essential_fill_by_channel_pct": {
+        "HYP": 77.7,
+        "SUP": 60.6,
+        "GRO": 60.5,
+        "WHS": 60.5,
+        "PHA": 54.0
+      },
+      "imported_essentials_fill_by_channel_pct": {
+        "HYP": 57.7,
+        "SUP": 54.4,
+        "GRO": 48.3,
+        "WHS": 48.2,
+        "PHA": 54.0
+      },
+      "essential_cases_at_plus8_price": 0,
+      "essentials_at_normal_price_fill_pct": 66.0,
+      "groceries_essentials_at_normal_price_fill_pct": 60.5,
+      "air_freight_cases": 0,
+      "packaging_overland_or_air": 0,
+      "overland_cases": 0,
+      "line_setups": 12,
+      "overtime_hours": 0,
+      "written_off_cases": 0,
+      "promo_spend_qar": 0
+    },
+    "engine_profit_only": {
+      "status": "Optimal",
+      "solve_seconds": 0.22,
+      "n_vars": 1248,
+      "n_cons": 491,
+      "contribution_qar": 17421884,
+      "fill_rate_pct": 84.0,
+      "essential_fill_pct": 84.0,
+      "essential_fill_by_channel_pct": {
+        "HYP": 88.3,
+        "SUP": 82.2,
+        "GRO": 82.2,
+        "WHS": 81.6,
+        "PHA": 80.0
+      },
+      "imported_essentials_fill_by_channel_pct": {
+        "HYP": 80.0,
+        "SUP": 80.0,
+        "GRO": 76.0,
+        "WHS": 24.0,
+        "PHA": 80.0
+      },
+      "essential_cases_at_plus8_price": 956817,
+      "essentials_at_normal_price_fill_pct": 20.9,
+      "groceries_essentials_at_normal_price_fill_pct": 11.2,
+      "air_freight_cases": 1800,
+      "packaging_overland_or_air": 270000,
+      "overland_cases": 5400,
+      "line_setups": 15,
+      "overtime_hours": 0,
+      "written_off_cases": 0,
+      "promo_spend_qar": 0
+    },
+    "engine_people_first": {
+      "status": "Optimal",
+      "solve_seconds": 0.76,
+      "n_vars": 1112,
+      "n_cons": 707,
+      "contribution_qar": 15374938,
+      "fill_rate_pct": 84.0,
+      "essential_fill_pct": 84.1,
+      "essential_fill_by_channel_pct": {
+        "HYP": 92.1,
+        "SUP": 86.5,
+        "GRO": 76.6,
+        "WHS": 78.4,
+        "PHA": 100.0
+      },
+      "imported_essentials_fill_by_channel_pct": {
+        "HYP": 74.9,
+        "SUP": 75.1,
+        "GRO": 64.3,
+        "WHS": 61.1,
+        "PHA": 100.0
+      },
+      "essential_cases_at_plus8_price": 0,
+      "essentials_at_normal_price_fill_pct": 84.1,
+      "groceries_essentials_at_normal_price_fill_pct": 76.6,
+      "air_freight_cases": 1800,
+      "packaging_overland_or_air": 270000,
+      "overland_cases": 5400,
+      "line_setups": 16,
+      "overtime_hours": 0,
+      "written_off_cases": 0,
+      "promo_spend_qar": 0
+    }
+  }
+}

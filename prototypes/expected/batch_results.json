@@ -1,0 +1,81 @@
+{
+  "seed": 13,
+  "baseline": {
+    "cases_total": 2944,
+    "cases_sold": 2177,
+    "cases_on_promo": 78,
+    "cases_donated": 0,
+    "cases_carried": 56,
+    "cases_rejected_at_dock": 527,
+    "cases_written_off": 710,
+    "write_off_rate_pct": 24.1,
+    "of_which_unavoidable": 0,
+    "write_off_cost_qar": 25339,
+    "promo_spend_qar": 2061,
+    "truck_trips": 24,
+    "recovered_value_qar": 148212
+  },
+  "optimised": {
+    "cases_total": 2944,
+    "cases_sold": 2323,
+    "cases_on_promo": 397,
+    "cases_donated": 553,
+    "cases_carried": 68,
+    "cases_rejected_at_dock": 0,
+    "cases_written_off": 0,
+    "write_off_rate_pct": 0.0,
+    "of_which_unavoidable": 0,
+    "write_off_cost_qar": 0,
+    "promo_spend_qar": 9000,
+    "truck_trips": 20,
+    "recovered_value_qar": 167429
+  },
+  "model_size": {
+    "variables": 1054,
+    "constraints": 178
+  },
+  "solve_seconds": 0.36,
+  "sensitivity_after_disruption": {
+    "+QAR 1,000 promo budget": 329,
+    "+2 truck trips per week": 0,
+    "+100 cases/week food-bank capacity": 0
+  },
+  "disruption": {
+    "batches_hit": [
+      "B07",
+      "B09",
+      "B12"
+    ],
+    "old_plan_in_new_reality": {
+      "cases_total": 2944,
+      "cases_sold": 2040,
+      "cases_on_promo": 397,
+      "cases_donated": 218,
+      "cases_carried": 68,
+      "cases_rejected_at_dock": 283,
+      "cases_written_off": 618,
+      "write_off_rate_pct": 21.0,
+      "of_which_unavoidable": 335,
+      "write_off_cost_qar": 12547,
+      "promo_spend_qar": 9000,
+      "truck_trips": 20,
+      "recovered_value_qar": 146260
+    },
+    "re_optimised": {
+      "cases_total": 2944,
+      "cases_sold": 2229,
+      "cases_on_promo": 397,
+      "cases_donated": 218,
+      "cases_carried": 162,
+      "cases_rejected_at_dock": 0,
+      "cases_written_off": 335,
+      "write_off_rate_pct": 11.4,
+      "of_which_unavoidable": 335,
+      "write_off_cost_qar": 4690,
+      "promo_spend_qar": 9000,
+      "truck_trips": 20,
+      "recovered_value_qar": 163465
+    },
+    "resolve_seconds": 0.2
+  }
+}
